@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3 Component Styles -->
+
+    <style name="RoundedDialog" parent="Theme.Material3.DayNight.Dialog.Alert">
+        <item name="dialogCornerRadius">20dp</item>
+    </style>
+
+
+    <style name="RoundedCorners" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+
+
+    <style name="ToolbarTheme" parent="ThemeOverlay.AppCompat.ActionBar">
+        <!-- Customize color of navigation drawer icon and back arrow -->
+        <item name="colorControlNormal">@color/white</item>
+    </style>
+
+    <!-- Button Styles -->
+    <style name="Widget.WhereDidIPutIt.Button.Filled" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/on_primary</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+    
+    <style name="Widget.WhereDidIPutIt.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/outline</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+    
+    <style name="Widget.WhereDidIPutIt.Button.Text" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">@color/primary</item>
+    </style>
+    
+    <!-- Card Styles -->
+    <style name="Widget.WhereDidIPutIt.Card.Elevated" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">1dp</item>
+    </style>
+    
+    <style name="Widget.WhereDidIPutIt.Card.Filled" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/surface_variant</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+    
+    <!-- Text Field Styles -->
+    <style name="Widget.WhereDidIPutIt.TextInputLayout.Filled" parent="Widget.MaterialComponents.TextInputLayout.FilledBox">
+        <item name="boxBackgroundColor">@color/surface_variant</item>
+        <item name="hintTextColor">@color/on_surface_variant</item>
+        <item name="boxCornerRadiusTopStart">4dp</item>
+        <item name="boxCornerRadiusTopEnd">4dp</item>
+        <item name="boxCornerRadiusBottomStart">4dp</item>
+        <item name="boxCornerRadiusBottomEnd">4dp</item>
+    </style>
+    
+    <style name="Widget.WhereDidIPutIt.TextInputLayout.Outlined" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/outline</item>
+        <item name="hintTextColor">@color/on_surface_variant</item>
+        <item name="boxCornerRadiusTopStart">4dp</item>
+        <item name="boxCornerRadiusTopEnd">4dp</item>
+        <item name="boxCornerRadiusBottomStart">4dp</item>
+        <item name="boxCornerRadiusBottomEnd">4dp</item>
+    </style>
+    
+    <!-- FAB Styles -->
+    <style name="Widget.WhereDidIPutIt.FAB.Primary" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="tint">@color/on_primary</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.WhereDidIPutIt.Component.FAB</item>
+    </style>
+    
+    <!-- Shape Styles -->
+    <style name="ShapeAppearance.WhereDidIPutIt.Component.FAB" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+    
+    <style name="ShapeAppearance.WhereDidIPutIt.Component.Button" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+    
+    <style name="ShapeAppearance.WhereDidIPutIt.Component.Card" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+    
+    <!-- Typography Styles -->
+    <style name="TextAppearance.WhereDidIPutIt.HeadlineLarge" parent="TextAppearance.MaterialComponents.Headline4">
+        <item name="android:textColor">@color/on_background</item>
+    </style>
+    
+    <style name="TextAppearance.WhereDidIPutIt.HeadlineMedium" parent="TextAppearance.MaterialComponents.Headline5">
+        <item name="android:textColor">@color/on_background</item>
+    </style>
+    
+    <style name="TextAppearance.WhereDidIPutIt.TitleLarge" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textColor">@color/on_background</item>
+    </style>
+    
+    <style name="TextAppearance.WhereDidIPutIt.TitleMedium" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textColor">@color/on_background</item>
+    </style>
+    
+    <style name="TextAppearance.WhereDidIPutIt.BodyLarge" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/on_background</item>
+    </style>
+    
+    <style name="TextAppearance.WhereDidIPutIt.BodyMedium" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="android:textColor">@color/on_background</item>
+    </style>
+    
+    <style name="TextAppearance.WhereDidIPutIt.LabelLarge" parent="TextAppearance.MaterialComponents.Button">
+        <item name="android:textColor">@color/on_background</item>
+    </style>
+    
+    <style name="TextAppearance.WhereDidIPutIt.LabelMedium" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textColor">@color/on_background</item>
+    </style>
+</resources>

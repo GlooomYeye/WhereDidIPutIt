@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/mainFragment">
+
+    <!-- Главный экран -->
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="com.example.wheredidiputit.ui.fragments.MainFragment"
+        tools:layout="@layout/fragment_main">
+
+        <action
+            android:id="@+id/action_main_to_search"
+            app:destination="@id/searchFragment" />
+
+        <action
+            android:id="@+id/action_main_to_addLocation"
+            app:destination="@id/addLocationFragment" />
+
+        <action
+            android:id="@+id/action_main_to_addItem"
+            app:destination="@id/addItemFragment" />
+
+        <action
+            android:id="@+id/action_main_to_itemDetail"
+            app:destination="@id/itemDetailFragment" />
+
+        <action
+            android:id="@+id/action_main_to_locationDetail"
+            app:destination="@id/locationDetailFragment" />
+    </fragment>
+
+    <!-- Просмотр места -->
+    <fragment
+        android:id="@+id/locationDetailFragment"
+        android:name="com.example.wheredidiputit.ui.fragments.LocationDetailFragment"
+        tools:layout="@layout/fragment_location_detail">
+
+        <argument
+            android:name="locationId"
+            app:argType="long"
+            android:defaultValue="1L" />
+
+        <action
+            android:id="@+id/action_locationDetail_to_search"
+            app:destination="@id/searchFragment" />
+
+        <action
+            android:id="@+id/action_locationDetail_to_addLocation"
+            app:destination="@id/addLocationFragment" />
+
+        <action
+            android:id="@+id/action_locationDetail_to_editLocation"
+            app:destination="@id/editLocationFragment" />
+
+        <action
+            android:id="@+id/action_locationDetail_to_addItem"
+            app:destination="@id/addItemFragment" />
+
+        <action
+            android:id="@+id/action_locationDetail_to_itemDetail"
+            app:destination="@id/itemDetailFragment" />
+
+        <action
+            android:id="@+id/action_locationDetail_self"
+            app:destination="@id/locationDetailFragment" />
+
+        <action
+            android:id="@+id/action_locationDetail_to_main"
+            app:destination="@id/mainFragment"
+            app:popUpTo="@id/mainFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <!-- Экран поиска -->
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.example.wheredidiputit.ui.fragments.SearchFragment"
+        android:label="Поиск"
+        tools:layout="@layout/fragment_search">
+        
+        <action
+            android:id="@+id/action_search_to_itemDetail"
+            app:destination="@id/itemDetailFragment" />
+    </fragment>
+
+    <!-- Добавление места -->
+    <fragment
+        android:id="@+id/addLocationFragment"
+        android:name="com.example.wheredidiputit.ui.fragments.AddLocationFragment"
+        android:label="Добавить место"
+        tools:layout="@layout/fragment_add_location">
+        
+        <argument
+            android:name="parentLocationId"
+            app:argType="long"
+            android:defaultValue="1L" />
+            
+        <action
+            android:id="@+id/action_addLocation_to_locationDetail"
+            app:destination="@id/locationDetailFragment"
+            app:popUpTo="@id/locationDetailFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <!-- Редактирование места -->
+    <fragment
+        android:id="@+id/editLocationFragment"
+        android:name="com.example.wheredidiputit.ui.fragments.EditLocationFragment"
+        android:label="Редактировать место"
+        tools:layout="@layout/fragment_edit_location">
+        
+        <argument
+            android:name="locationId"
+            app:argType="long" />
+            
+        <action
+            android:id="@+id/action_editLocation_to_locationDetail"
+            app:destination="@id/locationDetailFragment"
+            app:popUpTo="@id/locationDetailFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <!-- Добавление вещи -->
+    <fragment
+        android:id="@+id/addItemFragment"
+        android:name="com.example.wheredidiputit.ui.fragments.AddItemFragment"
+        android:label="Добавить вещь"
+        tools:layout="@layout/fragment_add_item">
+        
+        <argument
+            android:name="locationId"
+            app:argType="long" />
+            
+        <action
+            android:id="@+id/action_addItem_to_locationDetail"
+            app:destination="@id/locationDetailFragment"
+            app:popUpTo="@id/locationDetailFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <!-- Детали вещи -->
+    <fragment
+        android:id="@+id/itemDetailFragment"
+        android:name="com.example.wheredidiputit.ui.fragments.ItemDetailFragment"
+        android:label="Вещь"
+        tools:layout="@layout/fragment_item_detail">
+
+        <action
+            android:id="@+id/action_itemDetail_to_mainFragment"
+            app:destination="@id/mainFragment" />
+
+        <argument
+            android:name="itemId"
+            app:argType="long" />
+            
+        <action
+            android:id="@+id/action_itemDetail_to_editItem"
+            app:destination="@id/editItemFragment" />
+            
+        <action
+            android:id="@+id/action_itemDetail_to_locationDetail"
+            app:destination="@id/locationDetailFragment"
+            app:popUpTo="@id/locationDetailFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <!-- Редактирование вещи -->
+    <fragment
+        android:id="@+id/editItemFragment"
+        android:name="com.example.wheredidiputit.ui.fragments.EditItemFragment"
+        android:label="Редактировать вещь"
+        tools:layout="@layout/fragment_edit_item">
+        
+        <argument
+            android:name="itemId"
+            app:argType="long" />
+            
+        <action
+            android:id="@+id/action_editItem_to_itemDetail"
+            app:destination="@id/itemDetailFragment"
+            app:popUpTo="@id/itemDetailFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+</navigation>
